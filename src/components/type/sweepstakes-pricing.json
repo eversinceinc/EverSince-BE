@@ -1,0 +1,48 @@
+{
+  "collectionName": "components_type_sweepstakes_pricings",
+  "info": {
+    "displayName": "Sweepstakes"
+  },
+  "options": {},
+  "attributes": {
+    "startDate": {
+      "type": "datetime"
+    },
+    "endDate": {
+      "type": "datetime"
+    },
+    "priceOption1": {
+      "type": "integer",
+      "default": 10
+    },
+    "priceDescription1": {
+      "type": "text",
+      "default": "20 entries"
+    },
+    "priceOption2": {
+      "type": "integer",
+      "default": 25
+    },
+    "priceDescription2": {
+      "type": "text",
+      "default": "50 entries"
+    },
+    "priceOption3": {
+      "type": "integer",
+      "default": 50
+    },
+    "priceDescription3": {
+      "type": "text",
+      "default": "200 entries"
+    },
+    "priceOption4": {
+      "type": "integer",
+      "default": 100
+    },
+    "priceDescription4": {
+      "type": "text",
+      "default": "400 entries"
+    }
+  },
+  "config": {}
+}

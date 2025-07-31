@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_type_fixed_pricings",
+  "info": {
+    "displayName": "Fixed Price"
+  },
+  "options": {},
+  "attributes": {
+    "price": {
+      "type": "integer"
+    },
+    "quantity": {
+      "type": "integer"
+    }
+  },
+  "config": {}
+}
