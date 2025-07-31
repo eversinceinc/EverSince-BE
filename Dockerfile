@@ -1,61 +1,44 @@
 # Dockerfile
 
 # 1. --- Builder Stage ---
-# Get the base node image
+# This stage installs all dependencies and builds the TypeScript source.
 FROM node:18-alpine AS builder
-
-# Set the working directory
 WORKDIR /opt/app
 
-# Copy package.json and package-lock.json to the directory
-COPY package.json ./
-COPY yarn.lock ./
-# Or for npm:
-# COPY package-lock.json ./
+# Copy package files and install ALL dependencies (including devDependencies for building)
+COPY package.json yarn.lock ./
+# Or for npm: COPY package.json package-lock.json ./
+RUN yarn install --production=false
 
-# Install dependencies
-RUN yarn install
-# Or for npm:
-# RUN npm install
-
-# Copy the rest of the files
+# Copy the rest of the source code
 COPY . .
 
-# Build the app
+# Build the TypeScript project
 ENV NODE_ENV=production
 RUN yarn build
-# Or for npm:
-# RUN npm run build
 
 
 # 2. --- Runner Stage ---
-# Get the base node image
+# This stage creates the final, lean image with only what's needed for production.
 FROM node:18-alpine
-
-# Set the working directory
 WORKDIR /opt/app
-
-# Set to production mode
 ENV NODE_ENV=production
 
-# Copy the build artifacts from the builder stage
-COPY --from=builder /opt/app/package.json ./
-COPY --from=builder /opt/app/yarn.lock ./
-# Or for npm:
-# COPY --from=builder /opt/app/package-lock.json ./
-
-# Copy the built application
+# Copy compiled application from the builder stage
 COPY --from=builder /opt/app/dist ./dist
-COPY --from=builder /opt/app/node_modules ./node_modules
-COPY --from=builder /opt/app/config ./config
-COPY --from=builder /opt/app/database ./database
-COPY --from=builder /opt/app/public ./public
-COPY --from=builder /opt/app/.env.example ./.env
 
-# Expose the port Strapi is running on
+# Copy the built admin panel
+COPY --from=builder /opt/app/build ./build
+
+# Copy production node_modules
+COPY --from=builder /opt/app/node_modules ./node_modules
+
+# Copy package.json to be able to run the 'start' script
+COPY --from=builder /opt/app/package.json ./
+
+# Expose the port Strapi listens on
 EXPOSE 1337
 
-# Start the app
+# The 'strapi start' command is smart enough to run the compiled JS from the dist folder.
 CMD ["yarn", "start"]
-# Or for npm:
-# CMD ["npm", "run", "start"]
+# Or for npm: CMD ["npm", "run", "start"]
