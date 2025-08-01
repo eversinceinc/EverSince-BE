@@ -23,13 +23,13 @@ export interface TypeSweepstakesPricing extends Struct.ComponentSchema {
       'api::free-entry.free-entry'
     >;
     priceDescription1: Schema.Attribute.Text &
-      Schema.Attribute.DefaultTo<'20 entries'>;
+      Schema.Attribute.DefaultTo<'Donate US$10 to receive 20 chances to win.'>;
     priceDescription2: Schema.Attribute.Text &
-      Schema.Attribute.DefaultTo<'50 entries'>;
+      Schema.Attribute.DefaultTo<'Donate US$25 to receive 50chances to win.'>;
     priceDescription3: Schema.Attribute.Text &
-      Schema.Attribute.DefaultTo<'200 entries'>;
+      Schema.Attribute.DefaultTo<'Donate US$50 to receive 200 chances to win.'>;
     priceDescription4: Schema.Attribute.Text &
-      Schema.Attribute.DefaultTo<'400 entries'>;
+      Schema.Attribute.DefaultTo<'Donate US$100 to receive 400 chances to win.'>;
     priceOption1: Schema.Attribute.Integer & Schema.Attribute.DefaultTo<10>;
     priceOption2: Schema.Attribute.Integer & Schema.Attribute.DefaultTo<25>;
     priceOption3: Schema.Attribute.Integer & Schema.Attribute.DefaultTo<50>;

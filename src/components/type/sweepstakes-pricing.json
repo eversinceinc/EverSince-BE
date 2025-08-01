@@ -17,7 +17,7 @@
     },
     "priceDescription1": {
       "type": "text",
-      "default": "20 entries"
+      "default": "Donate US$10 to receive 20 chances to win."
     },
     "priceOption2": {
       "type": "integer",
@@ -25,7 +25,7 @@
     },
     "priceDescription2": {
       "type": "text",
-      "default": "50 entries"
+      "default": "Donate US$25 to receive 50chances to win."
     },
     "priceOption3": {
       "type": "integer",
@@ -33,7 +33,7 @@
     },
     "priceDescription3": {
       "type": "text",
-      "default": "200 entries"
+      "default": "Donate US$50 to receive 200 chances to win."
     },
     "priceOption4": {
       "type": "integer",
@@ -41,7 +41,7 @@
     },
     "priceDescription4": {
       "type": "text",
-      "default": "400 entries"
+      "default": "Donate US$100 to receive 400 chances to win."
     },
     "free_entry": {
       "type": "relation",
