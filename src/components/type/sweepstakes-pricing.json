@@ -42,6 +42,11 @@
     "priceDescription4": {
       "type": "text",
       "default": "400 entries"
+    },
+    "free_entry": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::free-entry.free-entry"
     }
   },
   "config": {}

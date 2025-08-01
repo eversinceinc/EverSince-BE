@@ -643,6 +643,33 @@ export interface ApiExperienceExperience extends Struct.CollectionTypeSchema {
   };
 }
 
+export interface ApiFreeEntryFreeEntry extends Struct.CollectionTypeSchema {
+  collectionName: 'free_entries';
+  info: {
+    displayName: 'Free Entry';
+    pluralName: 'free-entries';
+    singularName: 'free-entry';
+  };
+  options: {
+    draftAndPublish: true;
+  };
+  attributes: {
+    createdAt: Schema.Attribute.DateTime;
+    createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    locale: Schema.Attribute.String & Schema.Attribute.Private;
+    localizations: Schema.Attribute.Relation<
+      'oneToMany',
+      'api::free-entry.free-entry'
+    > &
+      Schema.Attribute.Private;
+    publishedAt: Schema.Attribute.DateTime;
+    updatedAt: Schema.Attribute.DateTime;
+    updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+  };
+}
+
 export interface ApiHomeBannerHomeBanner extends Struct.CollectionTypeSchema {
   collectionName: 'home_banners';
   info: {
@@ -1564,6 +1591,7 @@ declare module '@strapi/strapi' {
       'api::affiliate-code.affiliate-code': ApiAffiliateCodeAffiliateCode;
       'api::charity.charity': ApiCharityCharity;
       'api::experience.experience': ApiExperienceExperience;
+      'api::free-entry.free-entry': ApiFreeEntryFreeEntry;
       'api::home-banner.home-banner': ApiHomeBannerHomeBanner;
       'api::impact.impact': ApiImpactImpact;
       'api::luminary.luminary': ApiLuminaryLuminary;

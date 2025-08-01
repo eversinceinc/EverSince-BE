@@ -1,0 +1,14 @@
+{
+  "kind": "collectionType",
+  "collectionName": "free_entries",
+  "info": {
+    "singularName": "free-entry",
+    "pluralName": "free-entries",
+    "displayName": "Free Entry"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {}
+}

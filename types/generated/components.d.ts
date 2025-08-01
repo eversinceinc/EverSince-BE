@@ -18,6 +18,10 @@ export interface TypeSweepstakesPricing extends Struct.ComponentSchema {
   };
   attributes: {
     endDate: Schema.Attribute.DateTime;
+    free_entry: Schema.Attribute.Relation<
+      'oneToOne',
+      'api::free-entry.free-entry'
+    >;
     priceDescription1: Schema.Attribute.Text &
       Schema.Attribute.DefaultTo<'20 entries'>;
     priceDescription2: Schema.Attribute.Text &
