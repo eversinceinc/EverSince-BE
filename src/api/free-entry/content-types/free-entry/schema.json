@@ -10,5 +10,12 @@
     "draftAndPublish": true
   },
   "pluginOptions": {},
-  "attributes": {}
+  "attributes": {
+    "email": {
+      "type": "string"
+    },
+    "experience": {
+      "type": "string"
+    }
+  }
 }
