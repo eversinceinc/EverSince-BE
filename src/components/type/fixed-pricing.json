@@ -6,7 +6,7 @@
   "options": {},
   "attributes": {
     "price": {
-      "type": "integer"
+      "type": "biginteger"
     },
     "quantity": {
       "type": "integer"
