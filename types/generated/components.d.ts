@@ -6,7 +6,7 @@ export interface TypeFixedPricing extends Struct.ComponentSchema {
     displayName: 'Fixed Price';
   };
   attributes: {
-    price: Schema.Attribute.BigInteger;
+    price: Schema.Attribute.Integer;
     quantity: Schema.Attribute.Integer;
   };
 }
