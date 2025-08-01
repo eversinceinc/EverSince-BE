@@ -7,7 +7,7 @@
     "displayName": "Press"
   },
   "options": {
-    "draftAndPublish": true
+    "draftAndPublish": false
   },
   "pluginOptions": {
     "i18n": {

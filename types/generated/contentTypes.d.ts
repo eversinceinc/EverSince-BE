@@ -381,7 +381,7 @@ export interface ApiAboutUsAboutUs extends Struct.SingleTypeSchema {
     singularName: 'about-us';
   };
   options: {
-    draftAndPublish: true;
+    draftAndPublish: false;
   };
   pluginOptions: {
     i18n: {
@@ -445,7 +445,7 @@ export interface ApiAffiliateCodeAffiliateCode
     singularName: 'affiliate-code';
   };
   options: {
-    draftAndPublish: true;
+    draftAndPublish: false;
   };
   attributes: {
     code: Schema.Attribute.String &
@@ -480,7 +480,7 @@ export interface ApiCharityCharity extends Struct.CollectionTypeSchema {
     singularName: 'charity';
   };
   options: {
-    draftAndPublish: true;
+    draftAndPublish: false;
   };
   pluginOptions: {
     i18n: {
@@ -535,7 +535,7 @@ export interface ApiExperienceExperience extends Struct.CollectionTypeSchema {
     singularName: 'experience';
   };
   options: {
-    draftAndPublish: true;
+    draftAndPublish: false;
   };
   pluginOptions: {
     i18n: {
@@ -651,7 +651,7 @@ export interface ApiFreeEntryFreeEntry extends Struct.CollectionTypeSchema {
     singularName: 'free-entry';
   };
   options: {
-    draftAndPublish: true;
+    draftAndPublish: false;
   };
   attributes: {
     createdAt: Schema.Attribute.DateTime;
@@ -680,7 +680,7 @@ export interface ApiHomeBannerHomeBanner extends Struct.CollectionTypeSchema {
     singularName: 'home-banner';
   };
   options: {
-    draftAndPublish: true;
+    draftAndPublish: false;
   };
   pluginOptions: {
     i18n: {
@@ -743,7 +743,7 @@ export interface ApiImpactImpact extends Struct.SingleTypeSchema {
     singularName: 'impact';
   };
   options: {
-    draftAndPublish: true;
+    draftAndPublish: false;
   };
   pluginOptions: {
     i18n: {
@@ -789,7 +789,7 @@ export interface ApiLuminaryLuminary extends Struct.CollectionTypeSchema {
     singularName: 'luminary';
   };
   options: {
-    draftAndPublish: true;
+    draftAndPublish: false;
   };
   pluginOptions: {
     i18n: {
@@ -844,7 +844,7 @@ export interface ApiOrderOrder extends Struct.CollectionTypeSchema {
     singularName: 'order';
   };
   options: {
-    draftAndPublish: true;
+    draftAndPublish: false;
   };
   attributes: {
     amount: Schema.Attribute.Decimal;
@@ -881,7 +881,7 @@ export interface ApiPressPress extends Struct.SingleTypeSchema {
     singularName: 'press';
   };
   options: {
-    draftAndPublish: true;
+    draftAndPublish: false;
   };
   pluginOptions: {
     i18n: {
@@ -933,7 +933,7 @@ export interface ApiPrivacyPrivacy extends Struct.SingleTypeSchema {
     singularName: 'privacy';
   };
   options: {
-    draftAndPublish: true;
+    draftAndPublish: false;
   };
   pluginOptions: {
     i18n: {
@@ -988,7 +988,7 @@ export interface ApiPromoCodePromoCode extends Struct.CollectionTypeSchema {
     singularName: 'promo-code';
   };
   options: {
-    draftAndPublish: true;
+    draftAndPublish: false;
   };
   attributes: {
     code: Schema.Attribute.String &
@@ -1025,7 +1025,7 @@ export interface ApiTermsOfUseTermsOfUse extends Struct.SingleTypeSchema {
     singularName: 'terms-of-use';
   };
   options: {
-    draftAndPublish: true;
+    draftAndPublish: false;
   };
   pluginOptions: {
     i18n: {

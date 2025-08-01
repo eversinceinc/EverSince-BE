@@ -7,7 +7,7 @@
     "displayName": "Free Entry"
   },
   "options": {
-    "draftAndPublish": true
+    "draftAndPublish": false
   },
   "pluginOptions": {},
   "attributes": {
