@@ -38,11 +38,29 @@ export interface TypeSweepstakesPricing extends Struct.ComponentSchema {
   };
 }
 
+export interface WinnerSweepstakesWinners extends Struct.ComponentSchema {
+  collectionName: 'components_winner_sweepstakes_winners';
+  info: {
+    displayName: 'Sweepstakes Winners';
+  };
+  attributes: {
+    users_permissions_user: Schema.Attribute.Relation<
+      'oneToOne',
+      'plugin::users-permissions.user'
+    >;
+    winnerImages: Schema.Attribute.Media<
+      'images' | 'files' | 'videos' | 'audios',
+      true
+    >;
+  };
+}
+
 declare module '@strapi/strapi' {
   export module Public {
     export interface ComponentSchemas {
       'type.fixed-pricing': TypeFixedPricing;
       'type.sweepstakes-pricing': TypeSweepstakesPricing;
+      'winner.sweepstakes-winners': WinnerSweepstakesWinners;
     }
   }
 }

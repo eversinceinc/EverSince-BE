@@ -197,6 +197,16 @@
         "i18n": {
           "localized": true
         }
+      },
+      "conditions": {
+        "visible": {
+          "==": [
+            {
+              "var": "type"
+            },
+            "Sweepstakes"
+          ]
+        }
       }
     },
     "landingPageText": {
@@ -205,7 +215,37 @@
         "i18n": {
           "localized": true
         }
+      },
+      "conditions": {
+        "visible": {
+          "==": [
+            {
+              "var": "type"
+            },
+            "Sweepstakes"
+          ]
+        }
       }
+    },
+    "winner": {
+      "type": "component",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "conditions": {
+        "visible": {
+          "==": [
+            {
+              "var": "type"
+            },
+            "Sweepstakes"
+          ]
+        }
+      },
+      "component": "winner.sweepstakes-winners",
+      "repeatable": false
     }
   }
 }
