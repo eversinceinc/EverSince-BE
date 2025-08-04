@@ -11,6 +11,11 @@
     "endDate": {
       "type": "datetime"
     },
+    "free_entry": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::free-entry.free-entry"
+    },
     "priceOption1": {
       "type": "integer",
       "default": 10
@@ -42,11 +47,6 @@
     "priceDescription4": {
       "type": "text",
       "default": "Donate US$100 to receive 400 chances to win."
-    },
-    "free_entry": {
-      "type": "relation",
-      "relation": "oneToOne",
-      "target": "api::free-entry.free-entry"
     }
   },
   "config": {}
