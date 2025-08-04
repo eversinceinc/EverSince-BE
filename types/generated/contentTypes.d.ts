@@ -468,7 +468,9 @@ export interface ApiAffiliateCodeAffiliateCode
       'oneToOne',
       'plugin::users-permissions.user'
     >;
-    value: Schema.Attribute.Integer;
+    value: Schema.Attribute.Integer &
+      Schema.Attribute.Required &
+      Schema.Attribute.DefaultTo<10>;
   };
 }
 
