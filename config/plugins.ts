@@ -40,6 +40,16 @@ export default ({ env }) => {
             },
           },
         },
+        'strapi-import-export': {
+          enabled: true,
+          config: {
+            // Server's public URL - used for media file URLs
+            serverPublicHostname: 'https://your-server.com',
+            // Maximum number of concurrent media downloads
+            maxConcurrentDownloads: 5,
+            // Other options...
+          }
+        }
       },
     };
   } else {
