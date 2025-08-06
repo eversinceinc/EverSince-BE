@@ -44,8 +44,8 @@ export interface WinnerSweepstakesWinners extends Struct.ComponentSchema {
     displayName: 'Sweepstakes Winners';
   };
   attributes: {
-    users_permissions_user: Schema.Attribute.Relation<
-      'oneToOne',
+    users_permissions_users: Schema.Attribute.Relation<
+      'oneToMany',
       'plugin::users-permissions.user'
     >;
     winnerImages: Schema.Attribute.Media<
