@@ -576,6 +576,12 @@ export interface ApiExperienceExperience extends Struct.CollectionTypeSchema {
           localized: true;
         };
       }>;
+    finePrint: Schema.Attribute.Blocks &
+      Schema.Attribute.SetPluginOptions<{
+        i18n: {
+          localized: true;
+        };
+      }>;
     fixedPricing: Schema.Attribute.Component<'type.fixed-pricing', false> &
       Schema.Attribute.SetPluginOptions<{
         i18n: {

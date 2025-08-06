@@ -91,6 +91,14 @@
         }
       }
     },
+    "finePrint": {
+      "type": "blocks",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
     "termsAndConditions": {
       "type": "blocks",
       "pluginOptions": {
