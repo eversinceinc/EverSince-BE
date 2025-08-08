@@ -30,6 +30,10 @@ export interface TypeSweepstakesPricing extends Struct.ComponentSchema {
       Schema.Attribute.DefaultTo<'Donate US$50 to receive 200 chances to win.'>;
     priceDescription4: Schema.Attribute.Text &
       Schema.Attribute.DefaultTo<'Donate US$100 to receive 400 chances to win.'>;
+    priceEntry1: Schema.Attribute.Integer & Schema.Attribute.DefaultTo<20>;
+    priceEntry2: Schema.Attribute.Integer & Schema.Attribute.DefaultTo<50>;
+    priceEntry3: Schema.Attribute.Integer & Schema.Attribute.DefaultTo<200>;
+    priceEntry4: Schema.Attribute.Integer & Schema.Attribute.DefaultTo<400>;
     priceOption1: Schema.Attribute.Integer & Schema.Attribute.DefaultTo<10>;
     priceOption2: Schema.Attribute.Integer & Schema.Attribute.DefaultTo<25>;
     priceOption3: Schema.Attribute.Integer & Schema.Attribute.DefaultTo<50>;
