@@ -1,0 +1,93 @@
+/* ------------------------------
+   THEME-DEPENDENT VARIABLES
+------------------------------ */
+/* Swap login page logo in dark theme */
+[data-theme='dark'] .auth-container img {
+  content: url('/src/admin/extensions/logo-dark.png');
+}
+
+/* Swap sidebar logo in dark theme */
+[data-theme='dark'] aside img {
+  content: url('/src/admin/extensions/logo-dark.png');
+}
+
+/* Light Theme Variables */
+:root {
+  --accent-color: #424242;       /* dark grey accents */
+  --accent-hover: #212121;       /* almost black hover */
+  --accent-text: #ffffff;        /* white text on dark buttons */
+  --spinner-color: #424242;      /* loading spinner color */
+  --focus-outline: #9e9e9e;      /* medium grey focus ring */
+  --link-color: #424242;         /* link text */
+}
+
+/* Dark Theme Variables */
+[data-theme='dark'] {
+  --accent-color: #e0e0e0;       /* light grey accents */
+  --accent-hover: #ffffff;       /* white hover */
+  --accent-text: #000000;        /* black text on light buttons */
+  --spinner-color: #e0e0e0;      /* loading spinner color */
+  --focus-outline: #bdbdbd;      /* light grey focus ring */
+  --link-color: #e0e0e0;         /* link text */
+}
+
+/* ------------------------------
+   LOADING SPINNER
+------------------------------ */
+#strapi .circular-loader circle,
+#strapi svg[viewBox="0 0 50 50"] circle {
+  stroke: var(--spinner-color) !important;
+}
+
+/* ------------------------------
+   LOGIN PAGE MONOCHROME OVERRIDES
+------------------------------ */
+
+/* Remove purple gradient background */
+.auth-container {
+  background: var(--accent-color) !important; /* Solid background instead of gradient */
+}
+
+/* Light theme login background */
+:root .auth-container {
+  background: #f5f5f5 !important;
+}
+
+/* Dark theme login background */
+[data-theme='dark'] .auth-container {
+  background: #212121 !important;
+}
+
+/* Login card styling */
+.auth-container .auth-content {
+  background-color: var(--primary-background, #ffffff) !important;
+  border-radius: 8px !important;
+  box-shadow: none !important;
+  border: 1px solid var(--accent-color) !important;
+}
+
+/* Adjust card colors for dark theme */
+[data-theme='dark'] .auth-container .auth-content {
+  background-color: #424242 !important;
+  border-color: #e0e0e0 !important;
+}
+
+/* Remove purple button */
+.auth-container button[type='submit'] {
+  background-color: var(--accent-color) !important;
+  color: var(--accent-text) !important;
+  border: none !important;
+}
+
+.auth-container button[type='submit']:hover {
+  background-color: var(--accent-hover) !important;
+}
+
+/* Remove purple link under button (forgot password) */
+.auth-container a {
+  color: var(--link-color) !important;
+}
+
+.auth-container a:hover {
+  color: var(--accent-hover) !important;
+}
