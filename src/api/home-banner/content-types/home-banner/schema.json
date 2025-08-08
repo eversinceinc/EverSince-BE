@@ -23,13 +23,11 @@
         }
       }
     },
-    "link": {
-      "type": "string",
-      "pluginOptions": {
-        "i18n": {
-          "localized": true
-        }
-      }
+    "experience": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::experience.experience",
+      "mappedBy": "home_banner"
     },
     "heroBanner": {
       "type": "media",

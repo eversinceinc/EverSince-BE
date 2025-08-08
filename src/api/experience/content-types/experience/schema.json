@@ -254,6 +254,12 @@
       },
       "component": "winner.sweepstakes-winners",
       "repeatable": false
+    },
+    "home_banner": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::home-banner.home-banner",
+      "inversedBy": "experience"
     }
   }
 }

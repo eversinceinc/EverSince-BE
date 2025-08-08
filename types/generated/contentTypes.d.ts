@@ -588,6 +588,10 @@ export interface ApiExperienceExperience extends Struct.CollectionTypeSchema {
           localized: true;
         };
       }>;
+    home_banner: Schema.Attribute.Relation<
+      'oneToOne',
+      'api::home-banner.home-banner'
+    >;
     landingPageHeading: Schema.Attribute.Blocks &
       Schema.Attribute.SetPluginOptions<{
         i18n: {
@@ -726,6 +730,10 @@ export interface ApiHomeBannerHomeBanner extends Struct.CollectionTypeSchema {
     createdAt: Schema.Attribute.DateTime;
     createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
+    experience: Schema.Attribute.Relation<
+      'oneToOne',
+      'api::experience.experience'
+    >;
     heroBanner: Schema.Attribute.Media<
       'images' | 'files' | 'videos' | 'audios'
     > &
@@ -741,12 +749,6 @@ export interface ApiHomeBannerHomeBanner extends Struct.CollectionTypeSchema {
         };
       }>;
     heroText: Schema.Attribute.Blocks &
-      Schema.Attribute.SetPluginOptions<{
-        i18n: {
-          localized: true;
-        };
-      }>;
-    link: Schema.Attribute.String &
       Schema.Attribute.SetPluginOptions<{
         i18n: {
           localized: true;
