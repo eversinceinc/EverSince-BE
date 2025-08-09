@@ -32,8 +32,8 @@ export default {
           primary500: "#e0e0e0", // light grey text or contrast elements
           primary600: "#f5f5f5",
           primary700: "#ffffff", // pure white highlights
-          buttonPrimary500: "#ffffff",
-          buttonPrimary600: "#e0e0e0",
+          buttonPrimary500: "#616161",
+          buttonPrimary600: "#424242",
         },
       },
     },
