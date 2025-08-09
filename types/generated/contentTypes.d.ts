@@ -1062,7 +1062,7 @@ export interface ApiReferralCodeReferralCode
       'oneToOne',
       'plugin::users-permissions.user'
     >;
-    value: Schema.Attribute.Integer;
+    value: Schema.Attribute.Integer & Schema.Attribute.DefaultTo<10>;
   };
 }
 

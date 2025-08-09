@@ -15,7 +15,8 @@
       "type": "string"
     },
     "value": {
-      "type": "integer"
+      "type": "integer",
+      "default": 10
     },
     "users_permissions_user": {
       "type": "relation",
