@@ -84,10 +84,10 @@
       "target": "api::order.order",
       "mappedBy": "users_permissions_user"
     },
-    "affiliate_code": {
+    "referral_code": {
       "type": "relation",
       "relation": "oneToOne",
-      "target": "api::affiliate-code.affiliate-code",
+      "target": "api::referral-code.referral-code",
       "mappedBy": "users_permissions_user"
     }
   }

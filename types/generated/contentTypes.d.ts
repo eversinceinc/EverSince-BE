@@ -436,44 +436,6 @@ export interface ApiAboutUsAboutUs extends Struct.SingleTypeSchema {
   };
 }
 
-export interface ApiAffiliateCodeAffiliateCode
-  extends Struct.CollectionTypeSchema {
-  collectionName: 'affiliate_codes';
-  info: {
-    displayName: 'Affiliate Code';
-    pluralName: 'affiliate-codes';
-    singularName: 'affiliate-code';
-  };
-  options: {
-    draftAndPublish: false;
-  };
-  attributes: {
-    code: Schema.Attribute.String &
-      Schema.Attribute.Required &
-      Schema.Attribute.Unique;
-    createdAt: Schema.Attribute.DateTime;
-    createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
-      Schema.Attribute.Private;
-    locale: Schema.Attribute.String & Schema.Attribute.Private;
-    localizations: Schema.Attribute.Relation<
-      'oneToMany',
-      'api::affiliate-code.affiliate-code'
-    > &
-      Schema.Attribute.Private;
-    publishedAt: Schema.Attribute.DateTime;
-    updatedAt: Schema.Attribute.DateTime;
-    updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
-      Schema.Attribute.Private;
-    users_permissions_user: Schema.Attribute.Relation<
-      'oneToOne',
-      'plugin::users-permissions.user'
-    >;
-    value: Schema.Attribute.Integer &
-      Schema.Attribute.Required &
-      Schema.Attribute.DefaultTo<10>;
-  };
-}
-
 export interface ApiCharityCharity extends Struct.CollectionTypeSchema {
   collectionName: 'charities';
   info: {
@@ -1070,6 +1032,40 @@ export interface ApiPromoCodePromoCode extends Struct.CollectionTypeSchema {
   };
 }
 
+export interface ApiReferralCodeReferralCode
+  extends Struct.CollectionTypeSchema {
+  collectionName: 'referral_codes';
+  info: {
+    displayName: 'Referral Code';
+    pluralName: 'referral-codes';
+    singularName: 'referral-code';
+  };
+  options: {
+    draftAndPublish: false;
+  };
+  attributes: {
+    code: Schema.Attribute.String;
+    createdAt: Schema.Attribute.DateTime;
+    createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    locale: Schema.Attribute.String & Schema.Attribute.Private;
+    localizations: Schema.Attribute.Relation<
+      'oneToMany',
+      'api::referral-code.referral-code'
+    > &
+      Schema.Attribute.Private;
+    publishedAt: Schema.Attribute.DateTime;
+    updatedAt: Schema.Attribute.DateTime;
+    updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    users_permissions_user: Schema.Attribute.Relation<
+      'oneToOne',
+      'plugin::users-permissions.user'
+    >;
+    value: Schema.Attribute.Integer;
+  };
+}
+
 export interface ApiTermsOfUseTermsOfUse extends Struct.SingleTypeSchema {
   collectionName: 'terms_of_uses';
   info: {
@@ -1582,10 +1578,6 @@ export interface PluginUsersPermissionsUser
     draftAndPublish: false;
   };
   attributes: {
-    affiliate_code: Schema.Attribute.Relation<
-      'oneToOne',
-      'api::affiliate-code.affiliate-code'
-    >;
     blocked: Schema.Attribute.Boolean & Schema.Attribute.DefaultTo<false>;
     confirmationToken: Schema.Attribute.String & Schema.Attribute.Private;
     confirmed: Schema.Attribute.Boolean & Schema.Attribute.DefaultTo<false>;
@@ -1615,6 +1607,10 @@ export interface PluginUsersPermissionsUser
       }>;
     provider: Schema.Attribute.String;
     publishedAt: Schema.Attribute.DateTime;
+    referral_code: Schema.Attribute.Relation<
+      'oneToOne',
+      'api::referral-code.referral-code'
+    >;
     resetPasswordToken: Schema.Attribute.String & Schema.Attribute.Private;
     role: Schema.Attribute.Relation<
       'manyToOne',
@@ -1643,7 +1639,6 @@ declare module '@strapi/strapi' {
       'admin::transfer-token-permission': AdminTransferTokenPermission;
       'admin::user': AdminUser;
       'api::about-us.about-us': ApiAboutUsAboutUs;
-      'api::affiliate-code.affiliate-code': ApiAffiliateCodeAffiliateCode;
       'api::charity.charity': ApiCharityCharity;
       'api::experience.experience': ApiExperienceExperience;
       'api::free-entry.free-entry': ApiFreeEntryFreeEntry;
@@ -1654,6 +1649,7 @@ declare module '@strapi/strapi' {
       'api::press.press': ApiPressPress;
       'api::privacy.privacy': ApiPrivacyPrivacy;
       'api::promo-code.promo-code': ApiPromoCodePromoCode;
+      'api::referral-code.referral-code': ApiReferralCodeReferralCode;
       'api::terms-of-use.terms-of-use': ApiTermsOfUseTermsOfUse;
       'plugin::content-releases.release': PluginContentReleasesRelease;
       'plugin::content-releases.release-action': PluginContentReleasesReleaseAction;

@@ -1,10 +1,10 @@
 {
   "kind": "collectionType",
-  "collectionName": "affiliate_codes",
+  "collectionName": "referral_codes",
   "info": {
-    "singularName": "affiliate-code",
-    "pluralName": "affiliate-codes",
-    "displayName": "Affiliate Code"
+    "singularName": "referral-code",
+    "pluralName": "referral-codes",
+    "displayName": "Referral Code"
   },
   "options": {
     "draftAndPublish": false
@@ -12,20 +12,16 @@
   "pluginOptions": {},
   "attributes": {
     "code": {
-      "type": "string",
-      "required": true,
-      "unique": true
+      "type": "string"
     },
     "value": {
-      "type": "integer",
-      "required": true,
-      "default": 10
+      "type": "integer"
     },
     "users_permissions_user": {
       "type": "relation",
       "relation": "oneToOne",
       "target": "plugin::users-permissions.user",
-      "inversedBy": "affiliate_code"
+      "inversedBy": "referral_code"
     }
   }
 }
