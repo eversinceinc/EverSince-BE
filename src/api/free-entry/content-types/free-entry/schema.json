@@ -11,11 +11,29 @@
   },
   "pluginOptions": {},
   "attributes": {
-    "email": {
+    "firstName": {
       "type": "string"
+    },
+    "lastName": {
+      "type": "string"
+    },
+    "email": {
+      "type": "string",
+      "required": true,
+      "regex": "^[^\\\\s@]+@[^\\\\s@]+\\\\.[^\\\\s@]+$"
     },
     "experience": {
       "type": "string"
+    },
+    "slug": {
+      "type": "string"
+    },
+    "language": {
+      "type": "enumeration",
+      "enum": [
+        "en",
+        "zh-hant"
+      ]
     }
   }
 }
