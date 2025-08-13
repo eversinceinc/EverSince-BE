@@ -4440,10 +4440,10 @@
     "@codemirror/state" "^6.0.0"
     "@codemirror/view" "^6.0.0"
 
-"@uiw/codemirror-extensions-basic-setup@4.24.2":
-  version "4.24.2"
-  resolved "https://registry.yarnpkg.com/@uiw/codemirror-extensions-basic-setup/-/codemirror-extensions-basic-setup-4.24.2.tgz#07393837a46f9340cdc9e0b2cde1e2cb87e857eb"
-  integrity sha512-wW/gjLRvVUeYyhdh2TApn25cvdcR+Rhg6R/j3eTOvXQzU1HNzNYCVH4YKVIfgtfdM/Xs+N8fkk+rbr1YvBppCg==
+"@uiw/codemirror-extensions-basic-setup@4.25.1":
+  version "4.25.1"
+  resolved "https://registry.yarnpkg.com/@uiw/codemirror-extensions-basic-setup/-/codemirror-extensions-basic-setup-4.25.1.tgz#f6280248f6f4acd010d21b936538819b5b29a6d0"
+  integrity sha512-zxgA2QkvP3ZDKxTBc9UltNFTrSeFezGXcZtZj6qcsBxiMzowoEMP5mVwXcKjpzldpZVRuY+JCC+RsekEgid4vg==
   dependencies:
     "@codemirror/autocomplete" "^6.0.0"
     "@codemirror/commands" "^6.0.0"
@@ -4466,15 +4466,15 @@
     codemirror "^6.0.0"
 
 "@uiw/react-codemirror@^4.23.5":
-  version "4.24.2"
-  resolved "https://registry.yarnpkg.com/@uiw/react-codemirror/-/react-codemirror-4.24.2.tgz#fef46b32c52e1ba54dd26caf626fd51d7f37b087"
-  integrity sha512-kp7DhTq4RR+M2zJBQBrHn1dIkBrtOskcwJX4vVsKGByReOvfMrhqRkGTxYMRDTX6x75EG2mvBJPDKYcUQcHWBw==
+  version "4.25.1"
+  resolved "https://registry.yarnpkg.com/@uiw/react-codemirror/-/react-codemirror-4.25.1.tgz#eabfd78af19af38cda54a781527911f31f366ddf"
+  integrity sha512-eESBKHndoYkaEGlKCwRO4KrnTw1HkWBxVpEeqntoWTpoFEUYxdLWUYmkPBVk4/u8YzVy9g91nFfIRpqe5LjApg==
   dependencies:
     "@babel/runtime" "^7.18.6"
     "@codemirror/commands" "^6.1.0"
     "@codemirror/state" "^6.1.1"
     "@codemirror/theme-one-dark" "^6.0.0"
-    "@uiw/codemirror-extensions-basic-setup" "4.24.2"
+    "@uiw/codemirror-extensions-basic-setup" "4.25.1"
     codemirror "^6.0.0"
 
 "@vitejs/plugin-react-swc@3.6.0":
@@ -5819,11 +5819,6 @@ decompress-response@^7.0.0:
   dependencies:
     mimic-response "^3.1.0"
 
-deeks@3.1.0:
-  version "3.1.0"
-  resolved "https://registry.yarnpkg.com/deeks/-/deeks-3.1.0.tgz#ecc47c600bcc6dbda656c6d86bbc96cbe126fd41"
-  integrity sha512-e7oWH1LzIdv/prMQ7pmlDlaVoL64glqzvNgkgQNgyec9ORPHrT2jaOqMtRyqJuwWjtfb6v+2rk9pmaHj+F137A==
-
 deep-equal@~1.0.1:
   version "1.0.1"
   resolved "https://registry.yarnpkg.com/deep-equal/-/deep-equal-1.0.1.tgz#f5d260292b660e084eff4cdbc9f08ad3247448b5"
@@ -5983,11 +5978,6 @@ dnd-core@^16.0.1:
     "@react-dnd/asap" "^5.0.1"
     "@react-dnd/invariant" "^4.0.1"
     redux "^4.2.0"
-
-doc-path@4.1.1:
-  version "4.1.1"
-  resolved "https://registry.yarnpkg.com/doc-path/-/doc-path-4.1.1.tgz#5be8c1671877f6b719af5a6077c41904be8913ac"
-  integrity sha512-h1ErTglQAVv2gCnOpD3sFS6uolDbOKHDU1BZq+Kl3npPqroU3dYL42lUgMfd5UimlwtRgp7C9dLGwqQ5D2HYgQ==
 
 dom-accessibility-api@^0.5.9:
   version "0.5.16"
@@ -7778,14 +7768,6 @@ jsesc@^3.0.2:
   version "3.1.0"
   resolved "https://registry.yarnpkg.com/jsesc/-/jsesc-3.1.0.tgz#74d335a234f67ed19907fdadfac7ccf9d409825d"
   integrity sha512-/sM3dO2FOzXjKQhJuo0Q173wf2KOo8t4I8vHy6lF9poUp7bKT0/NHE8fPX23PwfhnykfqnC2xRxOnVw5XuGIaA==
-
-json-2-csv@^5.5.9:
-  version "5.5.9"
-  resolved "https://registry.yarnpkg.com/json-2-csv/-/json-2-csv-5.5.9.tgz#79d5b2d780028809d6e7f8e7e8fab36de5f4a93f"
-  integrity sha512-l4g6GZVHrsN+5SKkpOmGNSvho+saDZwXzj/xmcO0lJAgklzwsiqy70HS5tA9djcRvBEybZ9IF6R1MDFTEsaOGQ==
-  dependencies:
-    deeks "3.1.0"
-    doc-path "4.1.1"
 
 json-buffer@3.0.1:
   version "3.0.1"
@@ -10704,16 +10686,15 @@ stdin-discarder@^0.2.2:
   resolved "https://registry.yarnpkg.com/stdin-discarder/-/stdin-discarder-0.2.2.tgz#390037f44c4ae1a1ae535c5fe38dc3aba8d997be"
   integrity sha512-UhDfHmA92YAlNnCfhmq0VeNL5bDbiZGg7sZ2IvPsXubGkiNa9EC+tUTsjBRsYUAz87btI6/1wf4XoVvQ3uRnmQ==
 
-strapi-csv-import-export@^0.0.6:
-  version "0.0.6"
-  resolved "https://registry.yarnpkg.com/strapi-csv-import-export/-/strapi-csv-import-export-0.0.6.tgz#86748b0d9f344a6fe5fe5acce1bec16b2cf2523f"
-  integrity sha512-+1rsg0bHwUfXZl/LTRsr47FByrCX+/dlJ68rsLFjpgRncthaOWhFpXSmqIAQ7MAz0HQVfvfX+bjIgzn9wOfTgQ==
+strapi-import-export@^0.0.1:
+  version "0.0.1"
+  resolved "https://registry.yarnpkg.com/strapi-import-export/-/strapi-import-export-0.0.1.tgz#7a5790c78a873a5b0d9a5ef3b65240a429971f3b"
+  integrity sha512-iRUHGaCmxY3r6axaDTQKyumFMA66PcWHRQlsBvhdEAJaEYogvpoh1bOh1peG+H4gENTPTSt8wV2ZeImfYk8gKg==
   dependencies:
     "@monaco-editor/react" "^4.6.0"
     "@uiw/react-codemirror" "^4.23.5"
     csvtojson "^2.0.10"
     joi "^17.13.3"
-    json-2-csv "^5.5.9"
     react-intl "^6.7.2"
     react-singleton-hook "^4.0.1"
 

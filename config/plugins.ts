@@ -17,13 +17,6 @@ export default ({ env }) => {
           },
 				},
 			},
-      "strapi-csv-import-export": {
-        enabled: true,
-        config: {
-          authorizedExports: ["api::machine.machine", "api::order.order"],
-          authorizedImports: ["api::machine.machine", "api::order.order"]
-        }
-      },
 			upload: {
         config: {
           provider: 'aws-s3',
@@ -67,13 +60,6 @@ export default ({ env }) => {
           },
 				},
 			},
-      "strapi-csv-import-export": {
-        enabled: true,
-        config: {
-          authorizedExports: ["api::machine.machine", "api::order.order"],
-          authorizedImports: ["api::machine.machine", "api::order.order"]
-        }
-      },
 			upload: {
         config: {
           provider: 'aws-s3',
