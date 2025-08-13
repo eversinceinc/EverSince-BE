@@ -69,14 +69,8 @@
     "firstName": {
       "type": "string"
     },
-    "LastName": {
+    "lastName": {
       "type": "string"
-    },
-    "magicLinkToken": {
-      "type": "string"
-    },
-    "magicLinkTokenExpires": {
-      "type": "datetime"
     },
     "orders": {
       "type": "relation",
