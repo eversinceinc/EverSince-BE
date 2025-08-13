@@ -1,4 +1,5 @@
 import { factories } from '@strapi/strapi';
+import axios from 'axios';
 
 export default factories.createCoreController('api::order.order', ({ strapi }) => ({
 
@@ -29,12 +30,50 @@ export default factories.createCoreController('api::order.order', ({ strapi }) =
         // 5. Update the orderId in the response object we send back to the user.
         response.data.orderId = updatedOrder.orderId;
 
+        // 6. Send notification to Slack channel
+        const slackWebhookUrl = process.env.SLACK_WEBHOOK_URL;
+
+        if (slackWebhookUrl) {
+          const { customerName, customerEmail, amount, paymentMethod, transactionId } = updatedOrder;
+          
+          const slackMessage = {
+            text: 'Payment Received!',
+            blocks: [
+              {
+                type: 'section',
+                text: {
+                  type: 'mrkdwn',
+                  text: ':money_with_wings: *Payment Received!* :money_with_wings:',
+                },
+              },
+              {
+                type: 'divider',
+              },
+              {
+                type: 'section',
+                fields: [
+                  { type: 'mrkdwn', text: `*User:*\n${customerName}` },
+                  { type: 'mrkdwn', text: `*Email:*\n${customerEmail}` },
+                  { type: 'mrkdwn', text: `*Order ID:*\n${customOrderId}` },
+                  { type: 'mrkdwn', text: `*Amount:*\nUS$${amount}` },
+                  { type: 'mrkdwn', text: `*Payment Method:*\n${paymentMethod}` },
+                  { type: 'mrkdwn', text: `*Transaction ID:*\n${transactionId}` },
+                ],
+              },
+            ],
+          };
+
+          await axios.post(slackWebhookUrl, slackMessage);
+        } else {
+          console.warn("SLACK_WEBHOOK_URL is not set. Skipping notification.");
+        }
+
       } catch (error) {
         console.error("Error updating orderId after creation:", error);
       }
     }
 
-    // 6. Return the final response.
+    // 7. Return the final response.
     return response;
   }
 }));
