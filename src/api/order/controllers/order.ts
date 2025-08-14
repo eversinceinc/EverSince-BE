@@ -37,13 +37,13 @@ export default factories.createCoreController('api::order.order', ({ strapi }) =
           const { customerName, customerEmail, amount, paymentMethod, transactionId } = updatedOrder;
           
           const slackMessage = {
-            text: 'Payment Received!',
+            text: `US$${amount} Received from ${customerName}!`,
             blocks: [
               {
                 type: 'section',
                 text: {
                   type: 'mrkdwn',
-                  text: ':money_with_wings: *Payment Received!* :money_with_wings:',
+                  text: `:money_with_wings: *US$${amount} Received!* :money_with_wings:`,
                 },
               },
               {
