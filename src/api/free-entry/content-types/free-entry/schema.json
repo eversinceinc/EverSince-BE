@@ -19,8 +19,7 @@
     },
     "email": {
       "type": "string",
-      "required": true,
-      "regex": "^[^\\\\s@]+@[^\\\\s@]+\\\\.[^\\\\s@]+$"
+      "required": true
     },
     "experience": {
       "type": "string"
