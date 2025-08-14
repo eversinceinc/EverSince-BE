@@ -34,6 +34,13 @@
         "en",
         "zh-hant"
       ]
+    },
+    "source": {
+      "type": "enumeration",
+      "enum": [
+        "Form",
+        "Referral Code"
+      ]
     }
   }
 }
