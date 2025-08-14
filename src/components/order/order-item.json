@@ -1,0 +1,35 @@
+{
+  "collectionName": "components_order_order_items",
+  "info": {
+    "displayName": "Order Item"
+  },
+  "options": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "slug": {
+      "type": "string"
+    },
+    "type": {
+      "type": "enumeration",
+      "enum": [
+        "Sweepstakes",
+        "Fixed Price"
+      ]
+    },
+    "price": {
+      "type": "integer"
+    },
+    "entries": {
+      "type": "integer"
+    },
+    "description": {
+      "type": "string"
+    },
+    "experienceDocumentId": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

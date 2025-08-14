@@ -1,5 +1,21 @@
 import type { Schema, Struct } from '@strapi/strapi';
 
+export interface OrderOrderItem extends Struct.ComponentSchema {
+  collectionName: 'components_order_order_items';
+  info: {
+    displayName: 'Order Item';
+  };
+  attributes: {
+    description: Schema.Attribute.String;
+    entries: Schema.Attribute.Integer;
+    experienceDocumentId: Schema.Attribute.String;
+    name: Schema.Attribute.String;
+    price: Schema.Attribute.Integer;
+    slug: Schema.Attribute.String;
+    type: Schema.Attribute.Enumeration<['Sweepstakes', 'Fixed Price']>;
+  };
+}
+
 export interface TypeFixedPricing extends Struct.ComponentSchema {
   collectionName: 'components_type_fixed_pricings';
   info: {
@@ -62,6 +78,7 @@ export interface WinnerSweepstakesWinners extends Struct.ComponentSchema {
 declare module '@strapi/strapi' {
   export module Public {
     export interface ComponentSchemas {
+      'order.order-item': OrderOrderItem;
       'type.fixed-pricing': TypeFixedPricing;
       'type.sweepstakes-pricing': TypeSweepstakesPricing;
       'winner.sweepstakes-winners': WinnerSweepstakesWinners;

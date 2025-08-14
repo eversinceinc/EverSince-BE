@@ -24,9 +24,6 @@
     "amount": {
       "type": "decimal"
     },
-    "experiences": {
-      "type": "json"
-    },
     "customerName": {
       "type": "string"
     },
@@ -41,6 +38,11 @@
       "relation": "manyToOne",
       "target": "plugin::users-permissions.user",
       "inversedBy": "orders"
+    },
+    "experiences": {
+      "type": "component",
+      "component": "order.order-item",
+      "repeatable": true
     }
   }
 }
