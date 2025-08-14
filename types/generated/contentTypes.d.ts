@@ -661,7 +661,8 @@ export interface ApiFreeEntryFreeEntry extends Struct.CollectionTypeSchema {
     email: Schema.Attribute.String & Schema.Attribute.Required;
     experience: Schema.Attribute.String;
     firstName: Schema.Attribute.String;
-    language: Schema.Attribute.Enumeration<['en', 'zh-hant']>;
+    freeEntries: Schema.Attribute.Integer;
+    language: Schema.Attribute.Enumeration<['en', 'zh-Hant']>;
     lastName: Schema.Attribute.String;
     locale: Schema.Attribute.String & Schema.Attribute.Private;
     localizations: Schema.Attribute.Relation<

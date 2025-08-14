@@ -31,7 +31,7 @@
       "type": "enumeration",
       "enum": [
         "en",
-        "zh-hant"
+        "zh-Hant"
       ]
     },
     "source": {
@@ -40,6 +40,9 @@
         "Form",
         "Referral Code"
       ]
+    },
+    "freeEntries": {
+      "type": "integer"
     }
   }
 }
