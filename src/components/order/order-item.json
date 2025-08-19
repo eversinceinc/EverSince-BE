@@ -24,6 +24,9 @@
     "entries": {
       "type": "integer"
     },
+    "quantity": {
+      "type": "integer"
+    },
     "description": {
       "type": "string"
     },

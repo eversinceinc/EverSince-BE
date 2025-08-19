@@ -11,6 +11,7 @@ export interface OrderOrderItem extends Struct.ComponentSchema {
     experienceDocumentId: Schema.Attribute.String;
     name: Schema.Attribute.String;
     price: Schema.Attribute.Integer;
+    quantity: Schema.Attribute.Integer;
     slug: Schema.Attribute.String;
     type: Schema.Attribute.Enumeration<['Sweepstakes', 'Fixed Price']>;
   };
