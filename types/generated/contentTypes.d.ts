@@ -561,8 +561,7 @@ export interface ApiExperienceExperience extends Struct.CollectionTypeSchema {
         };
       }>;
     landingPageImage: Schema.Attribute.Media<
-      'images' | 'files' | 'videos' | 'audios',
-      true
+      'images' | 'files' | 'videos' | 'audios'
     > &
       Schema.Attribute.SetPluginOptions<{
         i18n: {
