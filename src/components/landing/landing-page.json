@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_landing_landing_pages",
+  "info": {
+    "displayName": "Landing Info Card"
+  },
+  "options": {},
+  "attributes": {
+    "landingImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "landingInfoTitle": {
+      "type": "string"
+    },
+    "landingInfoText": {
+      "type": "blocks"
+    }
+  },
+  "config": {}
+}

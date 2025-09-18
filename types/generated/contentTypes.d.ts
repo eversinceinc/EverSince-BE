@@ -554,21 +554,13 @@ export interface ApiExperienceExperience extends Struct.CollectionTypeSchema {
       'oneToOne',
       'api::home-banner.home-banner'
     >;
-    landingPageHeading: Schema.Attribute.Blocks &
+    landingHero: Schema.Attribute.Component<'landing.landing-cover', false> &
       Schema.Attribute.SetPluginOptions<{
         i18n: {
           localized: true;
         };
       }>;
-    landingPageImage: Schema.Attribute.Media<
-      'images' | 'files' | 'videos' | 'audios'
-    > &
-      Schema.Attribute.SetPluginOptions<{
-        i18n: {
-          localized: false;
-        };
-      }>;
-    landingPageText: Schema.Attribute.Blocks &
+    landingPage: Schema.Attribute.Component<'landing.landing-page', true> &
       Schema.Attribute.SetPluginOptions<{
         i18n: {
           localized: true;

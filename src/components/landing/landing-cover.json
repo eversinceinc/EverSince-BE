@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_landing_landing_covers",
+  "info": {
+    "displayName": "Landing Cover"
+  },
+  "options": {},
+  "attributes": {
+    "landingHeroTitle": {
+      "type": "string"
+    },
+    "landingHeroText": {
+      "type": "text"
+    },
+    "landingHeroImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  },
+  "config": {}
+}

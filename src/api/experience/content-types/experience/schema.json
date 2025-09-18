@@ -174,67 +174,6 @@
       "target": "api::promo-code.promo-code",
       "mappedBy": "experiences"
     },
-    "landingPageImage": {
-      "type": "media",
-      "pluginOptions": {
-        "i18n": {
-          "localized": false
-        }
-      },
-      "conditions": {
-        "visible": {
-          "==": [
-            {
-              "var": "type"
-            },
-            "Sweepstakes"
-          ]
-        }
-      },
-      "multiple": false,
-      "allowedTypes": [
-        "images",
-        "files",
-        "videos",
-        "audios"
-      ]
-    },
-    "landingPageHeading": {
-      "type": "blocks",
-      "pluginOptions": {
-        "i18n": {
-          "localized": true
-        }
-      },
-      "conditions": {
-        "visible": {
-          "==": [
-            {
-              "var": "type"
-            },
-            "Sweepstakes"
-          ]
-        }
-      }
-    },
-    "landingPageText": {
-      "type": "blocks",
-      "pluginOptions": {
-        "i18n": {
-          "localized": true
-        }
-      },
-      "conditions": {
-        "visible": {
-          "==": [
-            {
-              "var": "type"
-            },
-            "Sweepstakes"
-          ]
-        }
-      }
-    },
     "winner": {
       "type": "component",
       "pluginOptions": {
@@ -260,6 +199,46 @@
       "relation": "oneToOne",
       "target": "api::home-banner.home-banner",
       "inversedBy": "experience"
+    },
+    "landingPage": {
+      "type": "component",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "conditions": {
+        "visible": {
+          "==": [
+            {
+              "var": "type"
+            },
+            "Sweepstakes"
+          ]
+        }
+      },
+      "component": "landing.landing-page",
+      "repeatable": true
+    },
+    "landingHero": {
+      "type": "component",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "conditions": {
+        "visible": {
+          "==": [
+            {
+              "var": "type"
+            },
+            "Sweepstakes"
+          ]
+        }
+      },
+      "component": "landing.landing-cover",
+      "repeatable": false
     }
   }
 }

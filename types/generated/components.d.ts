@@ -1,5 +1,33 @@
 import type { Schema, Struct } from '@strapi/strapi';
 
+export interface LandingLandingCover extends Struct.ComponentSchema {
+  collectionName: 'components_landing_landing_covers';
+  info: {
+    displayName: 'Landing Cover';
+  };
+  attributes: {
+    landingHeroImage: Schema.Attribute.Media<
+      'images' | 'files' | 'videos' | 'audios'
+    >;
+    landingHeroText: Schema.Attribute.Text;
+    landingHeroTitle: Schema.Attribute.String;
+  };
+}
+
+export interface LandingLandingPage extends Struct.ComponentSchema {
+  collectionName: 'components_landing_landing_pages';
+  info: {
+    displayName: 'Landing Info Card';
+  };
+  attributes: {
+    landingImage: Schema.Attribute.Media<
+      'images' | 'files' | 'videos' | 'audios'
+    >;
+    landingInfoText: Schema.Attribute.Blocks;
+    landingInfoTitle: Schema.Attribute.String;
+  };
+}
+
 export interface OrderOrderItem extends Struct.ComponentSchema {
   collectionName: 'components_order_order_items';
   info: {
@@ -79,6 +107,8 @@ export interface WinnerSweepstakesWinners extends Struct.ComponentSchema {
 declare module '@strapi/strapi' {
   export module Public {
     export interface ComponentSchemas {
+      'landing.landing-cover': LandingLandingCover;
+      'landing.landing-page': LandingLandingPage;
       'order.order-item': OrderOrderItem;
       'type.fixed-pricing': TypeFixedPricing;
       'type.sweepstakes-pricing': TypeSweepstakesPricing;
